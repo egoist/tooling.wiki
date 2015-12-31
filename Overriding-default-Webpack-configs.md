@@ -1,1 +1,3 @@
 Drop a local `webpack.config.js` in your project. Everything inside will override the default `webpack.config.js`, if you `require` some external modules there you will have to install them locally inside your porject directory.
+
+Notice: Cli arguments always have a higher priority than that in `webpack.config.js`, which means, `--entry ./example` will override both default and local `webpack.config.js`.
