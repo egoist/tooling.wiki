@@ -11,4 +11,8 @@
 
 - [cssnext](https://github.com/MoOx/postcss-cssnext)
 
+**use `--cssmodules` to turn `css-modules` on**
+
+---
+
 The same plugins are also available when you `.vue` file.
