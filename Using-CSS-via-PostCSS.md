@@ -7,7 +7,7 @@
   - autoPrefixer
   - legacy-fallbak
 
-** use `--cssnext` to switch to:**
+**use `--cssnext` to switch to:**
 
 - [cssnext](https://github.com/MoOx/postcss-cssnext)
 
