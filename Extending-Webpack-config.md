@@ -11,6 +11,7 @@ export default function (config, options) {
 ```
 
 The first arg `config` is current Webpack config.
+
 The second arg `options` is CLI flags.
 
 The returned object will be deeply assigned into the current Webpack config and merged into a new one.
